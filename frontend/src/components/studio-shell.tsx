@@ -21,6 +21,7 @@ import type { ReactNode } from "react";
 const nav = [
   ["/studio", "Overview", LayoutDashboard],
   ["/studio/create", "Create UGC", Clapperboard],
+  ["/studio/media", "Media", Clapperboard],
   ["/studio/library", "My ads", Library],
   ["/studio/moodboards", "Moodboards", GalleryVerticalEnd],
   ["/studio/canvas", "Canvas", Network],
